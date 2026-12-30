@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" fill="none" role="img" aria-label="Michel Armani — desarrollador full-stack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090f"/>
+      <stop offset="55%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#05060a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#e2e8f0" fill-opacity="0.10"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="1200" height="330" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="330" fill="url(#bg)"/>
+    <rect width="1200" height="330" fill="url(#dots)"/>
+    <circle cx="940" cy="150" r="320" fill="url(#glow)"/>
+
+    <!-- wordmark -->
+    <text x="72" y="112" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="7" fill="#7dd3fc">DESARROLLADOR FULL-STACK</text>
+    <text x="68" y="196" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="72" letter-spacing="-1.5" fill="#f8fafc">Michel Armani</text>
+    <text x="72" y="248" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#94a3b8">de la base de datos al APK</text>
+
+    <rect x="72" y="272" width="86" height="3" rx="1.5" fill="url(#accent)"/>
+
+    <!-- right block: stack ledger -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+      <text x="760" y="96" fill="#64748b">01</text><text x="812" y="96" fill="#cbd5e1">FASTAPI / PYTHON</text>
+      <text x="760" y="124" fill="#64748b">02</text><text x="812" y="124" fill="#cbd5e1">NEXT.JS / REACT</text>
+      <text x="760" y="152" fill="#64748b">03</text><text x="812" y="152" fill="#cbd5e1">MYSQL / MARIADB</text>
+      <text x="760" y="180" fill="#64748b">04</text><text x="812" y="180" fill="#cbd5e1">PHP 8 / NODE</text>
+      <text x="760" y="208" fill="#64748b">05</text><text x="812" y="208" fill="#cbd5e1">CAPACITOR / ANDROID</text>
+    </g>
+
+    <!-- footer -->
+    <text x="72" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#64748b">CUBA · FREELANCE</text>
+    <text x="1128" y="306" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#64748b">michelarmani.com</text>
+  </g>
+</svg>
