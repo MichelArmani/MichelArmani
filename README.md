@@ -20,7 +20,9 @@ Me adapto con facilidad a nuevos requisitos, cambios de prioridades y tecnologí
 
 `Next.js` `React` `TypeScript` `PHP 8` `Node` `Google Maps` `Brevo` `JWT` `Capacitor` `Android`
 
-<a href="https://michelarmani.github.io/#trabajo"><img src="assets/avit.webp" width="100%" alt="Avit: viajes urbanos en Venezuela con tarifas configurables"></a>
+<a href="https://github.com/MichelArmani/Avit"><img src="assets/avit.webp" width="100%" alt="Avit: viajes urbanos en Venezuela con tarifas configurables"></a>
+
+Todo el código de Avit puede ser estudiado en su repositorio: **[github.com/MichelArmani/Avit](https://github.com/MichelArmani/Avit)**
 
 `Python` `FastAPI` `MySQL` `WebSocket` `MapLibre GL` `OSRM` `Nominatim` `Leaflet` `Capacitor`
 
