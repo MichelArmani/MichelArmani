@@ -16,7 +16,11 @@ Me adapto con facilidad a nuevos requisitos, cambios de prioridades y tecnologí
 
 ## Proyectos destacados
 
-<a href="https://michelarmani.github.io/#trabajo"><img src="assets/cubabusiness.webp" width="100%" alt="Cuba Business: courier de Florida a Cuba, México, Venezuela y Colombia"></a>
+<a href="https://recogidacb.com/"><img src="assets/cubabusiness.webp" width="100%" alt="Cuba Business: courier de Florida a Cuba, México, Venezuela y Colombia"></a>
+
+**Recogidas Cuba Business** es un producto en producción con [más de 100 usuarios](assets/usuarios-activos.png) activos y **50+ descargas en Play Store**. Cliente web y app descargable desde Google Play.
+
+<a href="https://recogidacb.com/"><img alt="Web" src="https://img.shields.io/badge/Web-recogidacb.com-f5b841?style=for-the-badge&logo=googlechrome&logoColor=07090f"></a> <a href="https://play.google.com/store/apps/details?id=com.recogidascubabusiness.app"><img alt="Play Store" src="https://img.shields.io/badge/Play%20Store-50%2B%20descargas-3DDC84?style=for-the-badge&logo=googleplay&logoColor=07090f"></a> <a href="https://play.google.com/store/apps/details?id=com.recogidascubabusiness.app"><img alt="En produccion" src="https://img.shields.io/badge/En%20producci%C3%B3n-100%2B%20usuarios%20activos-25D366?style=for-the-badge&logo=statuspage&logoColor=07090f"></a>
 
 `Next.js` `React` `TypeScript` `PHP 8` `Node` `Google Maps` `Brevo` `JWT` `Capacitor` `Android`
 
