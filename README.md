@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://michelarmani.my-board.org/"><img src="assets/portada.webp" width="100%" alt="Michel Armani, desarrollador full-stack"></a>
+<a href="https://michelarmani.github.io/"><img src="assets/portada.webp" width="100%" alt="Michel Armani, desarrollador full-stack"></a>
 
-<a href="https://michelarmani.my-board.org/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-f5b841?style=for-the-badge&logo=rocket&logoColor=07090f"></a> <a href="mailto:michelarmani.dev@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/Correo-e9ecf1?style=for-the-badge&logo=gmail&logoColor=07090f"></a> <a href="https://wa.me/5350763250"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=07090f"></a>
+<a href="https://michelarmani.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-f5b841?style=for-the-badge&logo=rocket&logoColor=07090f"></a> <a href="mailto:michelarmani.dev@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/Correo-e9ecf1?style=for-the-badge&logo=gmail&logoColor=07090f"></a> <a href="https://wa.me/15874166934"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=07090f"></a>
 
 </div>
 
@@ -16,11 +16,11 @@ Me adapto con facilidad a nuevos requisitos, cambios de prioridades y tecnologí
 
 ## Proyectos destacados
 
-<a href="https://michelarmani.my-board.org/#trabajo"><img src="assets/cubabusiness.webp" width="100%" alt="Cuba Business: courier de Florida a Cuba, México, Venezuela y Colombia"></a>
+<a href="https://michelarmani.github.io/#trabajo"><img src="assets/cubabusiness.webp" width="100%" alt="Cuba Business: courier de Florida a Cuba, México, Venezuela y Colombia"></a>
 
 `Next.js` `React` `TypeScript` `PHP 8` `Node` `Google Maps` `Brevo` `JWT` `Capacitor` `Android`
 
-<a href="https://michelarmani.my-board.org/#trabajo"><img src="assets/avit.webp" width="100%" alt="Avit: viajes urbanos en Venezuela con tarifas configurables"></a>
+<a href="https://michelarmani.github.io/#trabajo"><img src="assets/avit.webp" width="100%" alt="Avit: viajes urbanos en Venezuela con tarifas configurables"></a>
 
 `Python` `FastAPI` `MySQL` `WebSocket` `MapLibre GL` `OSRM` `Nominatim` `Leaflet` `Capacitor`
 
@@ -30,6 +30,6 @@ Me adapto con facilidad a nuevos requisitos, cambios de prioridades y tecnologí
 
 Respondo en menos de 2 horas los mensajes recibidos antes de las 20:00, hora de Cuba (UTC−5).
 
-<a href="https://michelarmani.my-board.org/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-f5b841?style=for-the-badge&logo=rocket&logoColor=07090f"></a> <a href="mailto:michelarmani.dev@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/Correo-e9ecf1?style=for-the-badge&logo=gmail&logoColor=07090f"></a> <a href="https://wa.me/5350763250"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=07090f"></a>
+<a href="https://michelarmani.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-f5b841?style=for-the-badge&logo=rocket&logoColor=07090f"></a> <a href="mailto:michelarmani.dev@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/Correo-e9ecf1?style=for-the-badge&logo=gmail&logoColor=07090f"></a> <a href="https://wa.me/15874166934"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=07090f"></a>
 
 </div>
